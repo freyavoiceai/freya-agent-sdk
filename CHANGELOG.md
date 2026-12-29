@@ -4,6 +4,11 @@ All notable changes to this package. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-29
+
+### Changed
+- Updated the bundled browser detector, `bowser`, from 2.14.1 to 2.15.1. Three of its user agent patterns slowed down sharply on a very long, repetitive user agent; they no longer do. In the browser details the client sends on connect, Safari on iOS 26 now reports its real OS version instead of 18.x, and Edge on Android and iOS reports the right engine. No change to the SDK's API.
+
 ## [0.4.0] - 2026-11-26
 
 ### Added
